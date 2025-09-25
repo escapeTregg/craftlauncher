@@ -1,0 +1,88 @@
+[19:41:22.814] <主线程> [Start] 程序版本：Release 2.10.6 (367)
+[19:41:22.814] <主线程> [Start] 识别码：52B7-0871-5CBB-CF82，已解锁反馈主题
+[19:41:22.814] <主线程> [Start] 程序路径：C:\Users\Administrator\Desktop\craftlauncher\Plain Craft Launcher 2.exe
+[19:41:22.814] <主线程> [Start] 系统编码：gb2312 (936, GBK=True)
+[19:41:22.814] <主线程> [Start] 管理员权限：False
+[19:41:22.821] <主线程> [Start] 第一阶段加载用时：62 ms
+[19:41:22.914] <主线程> [Start] 全新的 PCL，使用新的版本隔离默认值
+[19:41:22.934] <主线程> [UI] 刷新主题：0
+[19:41:22.984] <主线程> [Loader] 加载器 Minecraft Folder List 状态改变：Loading
+[19:41:22.984] <主线程> [Start] 第二阶段加载用时：172 ms
+[19:41:23.029] <L/Minecraft Folder List> [Minecraft] 已创建 launcher_profiles.json：C:\Users\Administrator\Desktop\craftlauncher\.minecraft\
+[19:41:23.032] <L/Minecraft Folder List> [Loader] 加载器 Minecraft Folder List 状态改变：Finished
+[19:41:23.309] <主线程> [System] 窗口已置顶，位置：(270, 181.333333333333), 900 x 550
+[19:41:23.314] <Animation> [Animation] 动画线程开始
+[19:41:23.314] <主线程> [Start] 第三阶段加载用时：125 ms
+[19:41:23.320] <初始化> [Start] 加载 DLL：Newtonsoft.Json
+[19:41:23.320] <初始化> [System] 获取资源：Newtonsoft.Json
+[19:41:23.327] <Version Check> [Launch] 没有已储存的 Minecraft 文件夹
+[19:41:23.327] <Version Check> [Loader] 加载器 Minecraft Folder List 状态改变：Loading
+[19:41:23.335] <L/Minecraft Folder List> [Loader] 加载器 Minecraft Folder List 状态改变：Finished
+[19:41:23.354] <Version Check> [Setup] 当前选择的 Minecraft 文件夹：C:\Users\Administrator\Desktop\craftlauncher\.minecraft\
+[19:41:23.354] <Version Check> [Launch] Minecraft 文件夹：C:\Users\Administrator\Desktop\craftlauncher\.minecraft\
+[19:41:23.354] <Version Check> [Launch] 当前选择的 Minecraft 版本无效：null
+[19:41:23.363] <Version Check> [Loader] 加载器 Minecraft Version List 状态改变：Loading
+[19:41:23.375] <L/Minecraft Version List> [Setup] 当前选择的 Minecraft 版本：
+[19:41:23.386] <L/Minecraft Version List> [Minecraft] 未找到可用 Minecraft 版本
+[19:41:23.386] <L/Minecraft Version List> [Loader] 加载器 Minecraft Version List 状态改变：Finished
+[19:41:23.394] <Version Check> [Launch] 无可用 Minecraft 版本
+[19:41:23.426] <主线程> [Loader] 加载器 Loader Skin Legacy 状态改变：Loading
+[19:41:23.435] <L/Loader Skin Legacy> [Loader] 加载器 Loader Skin Legacy 状态改变：Finished
+[19:41:23.458] <初始化> [Java] 缓存中有 3 个可用的 Java：
+[19:41:23.459] <初始化> [Java]  - JRE 8 (8.0.461)：C:\Program Files\Java\jre1.8.0_461\bin\
+[19:41:23.459] <初始化> [Java]  - JDK 17 (17.0.8)：C:\Users\Administrator\AppData\Roaming\.hmcl\java\windows-x86_64\mojang-java-runtime-gamma\bin\
+[19:41:23.459] <初始化> [Java]  - JDK 21 (21.0.3)：C:\Users\Administrator\AppData\Roaming\.hmcl\java\windows-x86_64\mojang-java-runtime-delta\bin\
+[19:41:23.480] <主线程> [Page] 实例化：清空主页 UI，来源为空
+[19:41:23.482] <主线程> [Minecraft] 启动按钮：无 Minecraft 版本，要求下载
+[19:41:23.482] <主线程> [Loader] 加载器 登录 状态改变：Loading
+[19:41:23.493] <L/登录> [Launch] 登录加载已开始
+[19:41:23.493] <L/登录> [Loader] 加载器 Loader Login Legacy 状态改变：Loading
+[19:41:23.493] <L/Loader Login Legacy> [Launch] 登录方式：离线（Escape_tregg）
+[19:41:23.497] <L/Loader Login Legacy> [Loader] 加载器 Loader Login Legacy 状态改变：Finished
+[19:41:23.505] <L/登录> [Launch] 登录加载已结束
+[19:41:23.505] <L/登录> [Loader] 加载器 登录 状态改变：Finished
+[19:41:23.516] <主线程> [Skin] 载入头像成功：Loader Skin Legacy
+[19:41:23.574] <初始化> [Loader] 加载器 DlClientList Mojang 状态改变：Loading
+[19:41:23.583] <初始化> [Loader] 加载器 PCL 服务 状态改变：Loading
+[19:41:23.584] <L/PCL 服务> [Server] 正在连接到 PCL 服务器
+[19:41:23.586] <TryClearTaskTemp> [System] 开始清理任务缓存文件夹
+[19:41:23.589] <TryClearTaskTemp> [System] 已清理任务缓存文件夹
+[19:41:23.591] <Telemetry> [System] 匿名数据上报：启动
+[19:41:23.595] <L/DlClientList Mojang> [Net] 发起网络请求（GET，https://launchermeta.mojang.com/mc/game/version_manifest.json），最大超时 10000
+[19:41:23.599] <Telemetry> [Start] 加载 DLL：CacheCow.Client.FileStore
+[19:41:23.599] <Telemetry> [System] 获取资源：CacheCow.Client.FileStore
+[19:41:23.601] <Telemetry> [Start] 加载 DLL：CacheCow.Common
+[19:41:23.601] <Telemetry> [System] 获取资源：CacheCow.Common
+[19:41:23.604] <Telemetry> [Start] 加载 DLL：CacheCow.Client
+[19:41:23.604] <Telemetry> [System] 获取资源：CacheCow.Client
+[19:41:23.608] <L/PCL 服务> [Net] 发起网络请求（GET，https://pcl2-server-1253424809.file.myqcloud.com/notice.cfg{CDN}），最大超时 10000
+[19:41:23.829] <L/PCL 服务> [Server] 服务器公告：178|370|369|5，无需更新
+[19:41:23.858] <L/PCL 服务> [Server] 重要等级 0，更新公告 True
+[19:41:23.859] <L/PCL 服务> [System] 更新已开始，静默：True
+[19:41:23.859] <L/PCL 服务> [Loader] 加载器 PCL 服务 状态改变：Finished
+[19:41:23.873] <主线程> [Loader] 加载器 启动器更新 状态改变：Loading
+[19:41:23.883] <Invoke 81> [Loader] 加载器 下载更新文件 状态改变：Loading
+[19:41:23.967] <下载 78/77/82#> [Download] Update.zip：开始，起始点 0，https://github.com/Meloong-Git/PCL/raw/main/%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88.zip
+[19:41:24.036] <主线程> [System] DPI：144，系统版本：Microsoft Windows NT 10.0.26100.0，PCL 位置：C:\Users\Administrator\Desktop\craftlauncher\Plain Craft Launcher 2.exe
+[19:41:24.086] <主线程> [Start] 加载 DLL：System.Net.Http.Formatting
+[19:41:24.086] <主线程> [System] 获取资源：System.Net.Http.Formatting
+[19:41:24.190] <L/DlClientList Mojang> [Download] Mojang 官方源加载耗时：593ms，可优先使用官方源
+[19:41:24.196] <L/DlClientList Mojang> [Loader] 加载器 DlClientList Mojang 状态改变：Finished
+[19:41:25.125] <主线程> [Control] 按下图标按钮：BtnTitleMin
+[19:41:30.044] <下载 78/77/82#> [Download] Update.zip：出错，已超时（6000ms）
+[19:41:30.082] <下载 78/77/94#> [Download] Update.zip：开始，起始点 0，https://pcl2-server-1253424809.file.myqcloud.com/update/Publi3.zip?sign=1758800484-159ea11d-0-cbe6670208ee6cd4711b6616d57982f2
+[19:41:30.149] <下载 78/77/94#> [Download] Update.zip：文件大小 2546678（2.43 M）
+[19:41:30.206] <NetManager StatRefresher> [Download] 速度下限已提升到 289 K
+[19:41:30.302] <NetManager StatRefresher> [Download] 速度下限已提升到 463 K
+[19:41:31.325] <NetManager StatRefresher> [Download] 速度下限已提升到 465 K
+[19:41:34.228] <下载 78/77/94#> [Download] Update.zip：已完成
+[19:41:34.230] <下载 78/77/94#> [Loader] 加载器 下载更新文件 状态改变：Finished
+[19:41:34.230] <下载 78/77/94#> [Loader] 加载器 安装更新 状态改变：Loading
+[19:41:34.232] <L/安装更新> [System] 无需清理目标更新文件：C:\Users\Administrator\Desktop\craftlauncher\PCL\Plain Craft Launcher 2.exe
+[19:41:34.475] <L/安装更新> [System] 更新文件解压完成
+[19:41:34.475] <L/安装更新> [Loader] 加载器 安装更新 状态改变：Finished
+[19:41:34.476] <L/安装更新> [Loader] 加载器 启动器更新 状态改变：Finished
+[19:43:42.923] <主线程> [Control] 按下图标按钮：BtnTitleClose
+[19:43:42.938] <主线程> [System] 收到关闭指令
+[19:43:43.158] <主线程> [System] 更新程序启动，参数：--update 6840 "Plain Craft Launcher 2.exe" "Plain Craft Launcher 2.exe" False
+[19:43:43.328] <主线程> [System] 程序已退出，返回值：Success
